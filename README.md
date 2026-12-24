@@ -1,4 +1,4 @@
-# Mosaab Abdelkawy
+content = r'''# Mosaab Abdelkawy
 
 ### Software Engineer · Full-Stack Developer
 
@@ -6,11 +6,24 @@
 
 I specialize in full-stack web development, backend architecture, API engineering, and database-driven applications. My focus is writing maintainable code, designing practical solutions, and building software that solves real business problems.
 
-\<p align="center">   \<a href="[https://mos3ab.tech](https://mos3ab.tech)">     \<img src="[https://img.shields.io/badge/Portfolio-mos3ab.tech-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-mos3ab.tech-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>   \</a>   \<a href="[https://www.linkedin.com/in/mosaab-abdelkawy/](https://www.linkedin.com/in/mosaab-abdelkawy/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:contact\@mos3ab.tech">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>   \<a href="[https://github.com/Mos3aB696](https://github.com/Mos3aB696)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
+<p align="center">
+  <a href="https://mos3ab.tech">
+    <img src="https://img.shields.io/badge/Portfolio-mos3ab.tech-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/mosaab-abdelkawy/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:contact@mos3ab.tech">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/Mos3aB696">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Software+Engineer;Backend+%26+API+Engineering;Building+Scalable+Web+Applications;Turning+Business+Problems+Into+Software](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Full-Stack+Software+Engineer;Backend+%26+API+Engineering;Building+Scalable+Web+Applications;Turning+Business+Problems+Into+Software)" alt="Typing SVG"/>
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Software+Engineer;Backend+%26+API+Engineering;Building+Scalable+Web+Applications;Turning+Business+Problems+Into+Software" alt="Typing SVG"/>
+</p>
 
 ---
 
@@ -39,27 +52,33 @@ Technologies I use to design, build, and maintain software applications.
 
 ### Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=ts,js,php,python,c](https://skillicons.dev/icons?i=ts,js,php,python,c)" alt="Programming Languages"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,php,python,c" alt="Programming Languages"/>
+</p>
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nextjs,react,html,css,tailwind,sass,vue,bootstrap](https://skillicons.dev/icons?i=nextjs,react,html,css,tailwind,sass,vue,bootstrap)" alt="Frontend Technologies"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,html,css,tailwind,sass,vue,bootstrap" alt="Frontend Technologies"/>
+</p>
 
 ### Backend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,django](https://skillicons.dev/icons?i=nodejs,express,nestjs,django)" alt="Backend Technologies"/> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django" alt="Backend Technologies"/>
+</p>
 
 ### Databases & Data Management
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma)" alt="Databases and ORM"/> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma" alt="Databases and ORM"/>
+</p>
 
 ### DevOps & Development Tools
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=linux,docker,git,github,bash,postman,vscode,vim](https://skillicons.dev/icons?i=linux,docker,git,github,bash,postman,vscode,vim)" alt="Development Tools"/> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,bash,postman,vscode,vim" alt="Development Tools"/>
+</p>
 
 ### Engineering Practices
 
@@ -139,11 +158,11 @@ Completed the ALX Software Engineering program, developing practical foundations
 
 ## 🏅 Certifications & Achievements
 
-| Certification               | Issuer / Organization | Date           |
-| --------------------------- | --------------------- | -------------- |
-| McKinsey Forward Program    | McKinsey & Company    | July 2024      |
-| Certified Software Engineer | ALX                   | September 2024 |
-| Volunteer Software Tutor    | ALX                   | September 2024 |
+| Certification | Issuer / Organization | Date |
+|---|---|---|
+| McKinsey Forward Program | McKinsey & Company | July 2024 |
+| Certified Software Engineer | ALX | September 2024 |
+| Volunteer Software Tutor | ALX | September 2024 |
 
 - [McKinsey Forward Certificate](https://www.credly.com/badges/a43ada77-f290-4f7f-98db-7b3c0d29acbc/public_url)
 - [ALX Software Engineering Certificate](https://intranet.alxswe.com/certificates/my8JLsM7xE)
@@ -153,13 +172,18 @@ Completed the ALX Software Engineering program, developing practical foundations
 
 ## 📊 GitHub Analytics
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Mos3aB696&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Mos3aB696\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mos3aB696&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Mos3aB696\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/> \</p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mos3aB696&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mos3aB696&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+</p>
 
-\<p align="center">   \<img width="75%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Mos3aB696&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Mos3aB696\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/> \</p>
+<p align="center">
+  <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=Mos3aB696&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
 
-\<p align="center">
-&#x20; \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Mos3aB696&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Mos3aB696\&theme=tokyo-night\&hide_border=true)" alt="Contribution Activity Graph"/>
-\</p>
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mos3aB696&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph"/>
+</p>
 
 ---
 
@@ -192,14 +216,28 @@ I'm open to connecting with engineering teams, founders, recruiters, and busines
 - Freelance software development projects.
 - Technical collaborations and interesting products.
 
-\<p align="center">   \<a href="[https://mos3ab.tech](https://mos3ab.tech)">     \<img src="[https://img.shields.io/badge/Explore_My_Portfolio-Visit_Now-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Explore_My_Portfolio-Visit_Now-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>   \</a>   \<a href="mailto\:contact\@mos3ab.tech">     \<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s_Talk-Get_In_Touch-25D366?style=for-the-badge&logo=gmail&logoColor=white"/>   \</a> \</p>
+<p align="center">
+  <a href="https://mos3ab.tech">
+    <img src="https://img.shields.io/badge/Explore_My_Portfolio-Visit_Now-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore My Portfolio"/>
+  </a>
+  <a href="mailto:contact@mos3ab.tech">
+    <img src="https://img.shields.io/badge/Let's_Talk-Get_In_Touch-25D366?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch"/>
+  </a>
+</p>
 
-\<p align="center">   \<i>"Great software is not just about writing code. It's about solving the right problems with the right engineering decisions."\</i> \</p>
+<p align="center">
+  <i>"Great software is not just about writing code. It's about solving the right problems with the right engineering decisions."</i>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Mos3aB696&style=flat-square&color=0A66C2&label=Profile+Views](https://komarev.com/ghpvc/?username=Mos3aB696\&style=flat-square\&color=0A66C2\&label=Profile+Views)" alt="Profile Views"/>
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Mos3aB696&style=flat-square&color=0A66C2&label=Profile+Views" alt="Profile Views"/>
+</p>
 
-\<p align="center">
-&#x20; \*\*Thanks for visiting. Let's connect and build something meaningful!\*\*
-\</p>
+<p align="center">
+  **Thanks for visiting. Let's connect and build something meaningful!**
+</p>
+'''
+path = "/mnt/data/README.md"
+with open(path, "w", encoding="utf-8") as f:
+    f.write(content)
+print(f"Created {path} ({len(content)} characters)")
